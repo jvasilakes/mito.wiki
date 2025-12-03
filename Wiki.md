@@ -3,7 +3,7 @@ This wiki will describe various aspects of the project in detail.
 
 # Load Cell
 
-The load cell is a simple stainless steel bracket with four 250 Ohm strain gauges in a Wheatstone bridge configuration, as shown below.
+The load cell is a simple stainless steel bracket with four 350 Ohm strain gauges in a Wheatstone bridge configuration, as shown below.
 
 ![Mito](https://github.com/jvasilakes/mito/blob/master/pics/load_cell_diagram.png?raw=true)
 
